@@ -1,0 +1,83 @@
+body{
+    background-color: yellowgreen;
+    padding: 10px;
+    text-align: 100px;
+}
+.caja-grid-main{
+    background-color: yellow;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 4fr 1fr;
+}
+.caja-grida{
+    background-color: red;
+    margin: 10px;
+    border: 4px;
+    border-style: solid;
+    border-color: black;
+    font-size: 25px;
+    grid-column: 1/4;
+}
+.caja-gridb{
+    background-color: red;
+    margin: 10px;
+    border: 4px;
+    border-style: solid;
+    border-color: black;
+    font-size: 25px;
+    grid-row: 2/5;
+}
+.caja-gridc{
+    background-color: red;
+    margin: 10px;
+    border: 4px;
+    border-style: solid;
+    border-color: black;
+    font-size: 25px;
+    grid-row: 2/5;
+}
+.caja-gridd{
+    background-color: red;
+    margin: 10px;
+    border: 4px;
+    border-style: solid;
+    border-color: black;
+    font-size: 25px;
+    grid-row: 2/5;
+}
+.caja-gride{
+    background-color: red;
+    margin: 10px;
+    border: 4px;
+    border-style: solid;
+    border-color: black;
+    font-size: 25px;
+    grid-column: 1/4;
+}
+.caja-flex-main{
+    background-color: yellow;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap-reverse;
+    justify-content: center; 
+    justify-content: space-around;
+    justify-content: center;
+    align-items: center;
+}
+.caja-flex-main .caja-flex{
+    background-color: yellowgreen ;
+    margin: 5px;
+    border: 4px;
+    border-style: solid;
+    border-color: black;
+    color: tomato;
+    width: 250px;
+    height: 250px;
+}
+.img{
+    padding: 20px;
+    width: 200px;
+    height: 200px ;
+}
